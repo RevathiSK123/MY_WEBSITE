@@ -38,12 +38,17 @@ nav a:hover {
     justify-content: space-around;
     align-items: center;
     height: 90vh;
+    flex-wrap: wrap;
 }
 
 .hero img {
     width: 250px;
     border-radius: 50%;
     border: 5px solid #38bdf8;
+}
+
+.hero-text {
+    max-width: 500px;
 }
 
 .hero-text h1 {
@@ -87,16 +92,18 @@ button:hover {
     border-radius: 12px;
 }
 
+/* SKILLS GRID */
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns */
-    gap: 20px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
-/* SKILLS */
+/* SKILL BOX */
 .skill {
-    margin: 15px 0;
-    text-align: left;
+    background: #334155;
+    padding: 15px;
+    border-radius: 10px;
 }
 
 /* FOOTER */
@@ -104,4 +111,20 @@ footer {
     background: #020617;
     padding: 15px;
     text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card {
+        width: 90%;
+    }
 }
